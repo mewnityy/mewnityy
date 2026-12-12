@@ -2,7 +2,7 @@
   <h1>Hello, I'm Volodymyr!</h1>
   <p>
     Welcome to my GitHub profile!<br>
-    I'm a beginner programmer continuously learning and growing in the world of web and software development/🚀
+    I'm a beginner programmer continuously learning and growing in the world of web and software development.
   </p>
 </div>
 
@@ -16,8 +16,10 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" alt="Linux Mint" />
+  <img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" alt="Linux 
+    Mint" /> 
+    <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" /> 
+  
 </div>
 ---
 
@@ -27,19 +29,10 @@
 
 ---
 
-## 🚀 About Me
-
-<div align="center">
-  <em>
-    Adventurer, meme lover, coder and sometimes philosopher.<br>
-    I use mint btw
-  </em>
-</div>
-
 ## 🤝 Connect with Me
 
 <div align="center">
-  <a href="https://t.me/mewntech" target="_blank">
+  <a href="https://t.me/mewnityy" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-1DA1F2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
   </a>
   <a href="https://www.tiktok.com/@mewnity" target="_blank">
@@ -48,10 +41,10 @@
   <a href="https://www.reddit.com/user/mewnityy" target="_blank">
     <img src="https://img.shields.io/badge/Reddit-1DA1F2?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit">
   </a>
-  <a href="https://twitter.com/MewnityTech" target="_blank">
+  <a href="https://twitter.com/mewnityy" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
   </a>
-  <a href="https://elemsocial.com/e/mew" target="_blank">
+  <a href="https://elemsocial.com/e/mewnityy" target="_blank">
     <img src="https://img.shields.io/badge/Element-1DA1F2?style=for-the-badge&logo=telegram&logoColor=white" alt="Element">
   </a>
 </div>
@@ -60,6 +53,6 @@
 
 <div align="center">
   <sub>
-    <i>Let's build something cool and funny together!</i>
+    <i>Who is a democrat to a crusader? </i>
   </sub>
 </div>
